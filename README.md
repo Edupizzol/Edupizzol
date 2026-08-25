@@ -1,8 +1,9 @@
 # Olá, eu sou o Eduardo! 
-
 Sou estudante de Engenharia de Software na Universidade de Brasília (FGA/UnB). Minha paixão é unir engenharia, lógica e criatividade para desenvolver soluções eficientes, escaláveis e inteligentes. Atualmente, foco na criação de projetos robustos utilizando principalmente **Java** e **Python**, explorando ecossistemas como **Spring Boot**, **Django** e **Flask**, além de possuir uma sólida base em modelagem e gerenciamento de **Bancos de Dados**.
 
 Atuo ativamente como pesquisador/desenvolvedor no ecossistema de inovação da universidade através do projeto **Makers no AI-Lab**, trabalhando com desenvolvimento tecnológico prático e análise de dados. Além disso, sou praticante de **Programação Competitiva**, utilizando **C** e **C++** para otimização de algoritmos e resolução de problemas complexos de alta performance.
+
+Atualmente sou **estagiário no MCTI** (Ministério da Ciência, Tecnologia e Inovação), e também participo ativamente de **hackathons**, buscando aplicar na prática habilidades de desenvolvimento, trabalho em equipe e resolução de problemas sob pressão de tempo.
 
 Tenho grande experiência em **desenvolvimento de software em equipe**, atuando inclusive na liderança técnica e gestão de projetos acadêmicos utilizando metodologias ativas e ágeis.
 
