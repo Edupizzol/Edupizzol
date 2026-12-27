@@ -1,58 +1,71 @@
-<h1 align="center">Olá, eu sou o Eduardo</h1>
+<div align="center">
 
-<p align="center">
-  Estudante de <b>Engenharia de Software</b> na <b>UnB (FCTE/FGA)</b> · Brasília, DF
-</p>
+<img src="assets/header.svg" alt="Tela de título de jogo em pixel art: um robozinho mascote acena sob um céu estrelado e diz “Olá! Eu construo agentes de IA”, ao lado do nome EDUARDO e do texto AI Engineering, Agentes, ML, LLMs" width="100%">
 
-<p align="center">
-  <a href="https://edupizzol.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfólio-0d1117?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/eduardo-jesus-dal-pizzol-343785380/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:edupizzol16@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-</p>
+# Olá, eu sou o Eduardo
 
----
+**Engenharia de Software · UnB (FCTE/FGA) · Brasília, DF**<br>
+AI Engineering · Machine Learning · NLP · LLMs · Agentes
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-edupizzol.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://edupizzol.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Dal%20Pizzol-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-jesus-dal-pizzol-343785380/)
+
+</div>
+
+<img src="assets/separador.svg" alt="Separador: placa de madeira em pixel art com uma moeda" width="100%">
 
 ### Sobre mim
 
-Gosto de unir engenharia, lógica e criatividade para construir soluções eficientes e bem pensadas. Trabalho principalmente com **Python** e **Java**, tenho uma base sólida em **bancos de dados** e pratico **programação competitiva** em **C/C++**.
+Construo produtos com IA aplicada e engenharia de software: agentes que fazem trabalho real, com guardrails, evals e uma pessoa no controle. Trabalho principalmente com **Python** e **Java**, tenho base sólida em **bancos de dados** e pratico **programação competitiva** em **C/C++**.
 
-- Estagiário no **MCTI** (Ministério da Ciência, Tecnologia e Inovações)
-- Desenvolvendo o **Postmortem**, um xadrez online com review de partidas usando Stockfish
-- Estudando deep learning aplicado e escrevendo artigos na área
-- Participo de hackathons e contests de programação competitiva
+- Estagiário no **Eldorado** (antes: MCTI — Ministério da Ciência, Tecnologia e Inovações)
+- Desenvolvendo um **chatbot de WhatsApp para comércios locais** — agendamento e atendimento com LLM, extração validada, defesa contra prompt injection e harness de evals
+- Monitor de graduação na UnB (Algoritmos e Programação de Computadores · Estruturas de Dados e Algoritmos · Álgebra Linear)
+- Participo de hackathons e contests de programação competitiva — geralmente em dupla, sempre com um pitch afiado
+- Nas horas vagas: xadrez blitz e death metal
 
----
+<img src="assets/separador.svg" alt="Separador: placa de madeira em pixel art com uma moeda" width="100%">
 
 ### Experiência
 
-**Estagiário de TI — MCTI** · *ago/2026 – dez/2026*  
-Coordenação-Geral de Tecnologias em Semicondutores (CGSM/DEINC/SETAD), ligada ao PADIS.  
-Manutenção do site do PADIS no gov.br (Plone), dashboard em Power BI, mapa interativo das empresas beneficiárias (Folium) e melhorias na ferramenta de extração de dados de relatórios das empresas.
+**Estagiário — Eldorado** · *dez/2026 – atual*
 
-**Pesquisador / Desenvolvedor — Makers, AI-Lab (UnB)**  
+**Estagiário de TI — MCTI** · *ago/2026 – dez/2026*
+
+Coordenação-Geral de Tecnologias em Semicondutores (CGSM/DEINC/SETAD), ligada ao PADIS. Manutenção do site do PADIS no gov.br (Plone), dashboard em Power BI, mapa interativo das empresas beneficiárias (Folium) e melhorias na ferramenta de extração de dados de relatórios das empresas.
+
+**Pesquisador / Desenvolvedor — Makers, AI-Lab (UnB)**
+
 Desenvolvimento tecnológico prático e análise de dados no ecossistema de inovação da universidade.
 
-**Monitor de graduação — UnB**  
+**Monitor de graduação — UnB**
+
 Algoritmos e Programação de Computadores (2025.2) · Estruturas de Dados e Algoritmos e Álgebra Linear (2026.1).
 
-**Líder técnico — Parnas (Métodos de Desenvolvimento de Software)**  
+**Líder técnico — Parnas (Métodos de Desenvolvimento de Software)**
+
 Liderança de uma equipe de 12 pessoas no desenvolvimento de uma plataforma de gestão financeira para microempresas, com metodologias ágeis.
 
----
+<img src="assets/separador.svg" alt="Separador: placa de madeira em pixel art com uma moeda" width="100%">
 
 ### Projetos em destaque
 
 | Projeto | Descrição | Stack |
-|---|---|---|
-| [**Juiz Online de Férias**](https://juiz.gabrielssegatto.com.br/) | Mini online judge com execução isolada de código em C, C++ e Python | Flask · SQLAlchemy · Docker |
+| --- | --- | --- |
+| [**Juiz Online de Férias**](https://juiz.gabrielssegatto.com.br) | Mini online judge com execução isolada de código em C, C++ e Python — feito com carinho, ainda uso pra testar problemas do CSES | Flask · SQLAlchemy · Docker |
 | [**odonto-cnn**](https://github.com/Edupizzol/odonto-cnn) | ResNet50 vs EfficientNet-B0 na classificação de lesões em radiografias dentárias (DENTEX), com artigo IEEE | Python · PyTorch |
 | [**Parnas**](https://github.com/FGA0138-MDS-Ajax/2026.1-T01-Parnas) | Plataforma de gestão financeira para microempresas, desenvolvida por uma equipe de 12 pessoas sob minha liderança | Flask · PostgreSQL · React |
+| **Chatbot WhatsApp** *(em construção)* | Agente de agendamento para comércios locais: o modelo propõe, a agenda confirma; evals medindo qualidade, latência e custo | Python · Gemini API |
 
-**Hackathons:** IBM TechXchange Dev Day 2026 · IBM Z Datathon 2026 · Hackathon PMI-DF 2026 (desafio Krill Tech) · Vultr Agent Rush
+**Hackathons:** IBM TechXchange Dev Day 2026 · IBM Z Datathon 2026 · Hackathon PMI-DF 2026 (desafio Krill Tech) · Vultr Agent Rush · Dark Factory
 
----
+<img src="assets/separador.svg" alt="Separador: placa de madeira em pixel art com uma moeda" width="100%">
 
 ### Tecnologias
+
+<p align="center">
+  <img src="assets/inventario.svg" alt="Inventário de jogo em pixel art com seis itens: Python, Java, C++, PyTorch, Docker e Arch Linux" width="100%">
+</p>
 
 <p align="center">
   <img alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
@@ -77,11 +90,13 @@ Liderança de uma equipe de 12 pessoas no desenvolvimento de uma plataforma de g
   <img alt="Arch Linux" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/archlinux/archlinux-original.svg">
 </p>
 
----
+<img src="assets/separador.svg" alt="Separador: placa de madeira em pixel art com uma moeda" width="100%">
 
 ### Estatísticas do GitHub
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Edupizzol&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Edupizzol&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Linguagens mais usadas">
-</p>
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats-extended.vercel.app/api?username=Edupizzol&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Edupizzol&layout=compact&theme=dracula&hide_border=true)
+
+</div>
