@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Tela de título de jogo em pixel art: um robozinho mascote acena sob um céu estrelado e diz “Olá! Eu construo agentes de IA”, ao lado do nome EDUARDO e do texto AI Engineering, Agentes, ML, LLMs" width="100%">
+<img src="assets/perfil/topo.svg" alt="Uma rede neural de 27.937 parâmetros aprende a desenhar um robô e o nome EDUARDO: começa em ruído no passo 0, com perda 0,72, e chega ao desenho nítido no passo 2200, com perda 0,02" width="100%">
 
 # Olá, eu sou o Eduardo
 
 **Construo agentes de IA que mostram de onde tiraram cada resposta.**<br>
 Estudante de Engenharia de Software na UnB, em Brasília
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-edupizzol.github.io-0d1117?style=for-the-badge)](https://edupizzol.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Dal%20Pizzol-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/eduardo-jesus-dal-pizzol-343785380/)
-[![Currículo](https://img.shields.io/badge/Currículo-PDF-7a55c7?style=for-the-badge)](https://edupizzol.github.io/curriculo.pdf)
+[![Portfólio](https://img.shields.io/badge/Portfólio-edupizzol.github.io-17305f?style=for-the-badge&labelColor=0f1b3d)](https://edupizzol.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Dal%20Pizzol-17305f?style=for-the-badge&labelColor=0f1b3d)](https://www.linkedin.com/in/eduardo-jesus-dal-pizzol-343785380/)
+[![Currículo](https://img.shields.io/badge/Currículo-PDF-d9562b?style=for-the-badge&labelColor=0f1b3d)](https://edupizzol.github.io/curriculo.pdf)
 
 [Portfolio in English](https://edupizzol.github.io/en/) · [Résumé in English](https://edupizzol.github.io/resume.pdf)
 
@@ -20,7 +20,7 @@ Estudante de Engenharia de Software na UnB, em Brasília
 - **Dois artigos** de deep learning em coautoria, feitos com PyTorch na UnB
 - **Estágio no Instituto Eldorado** a partir de janeiro de 2027. Antes, no Ministério da Ciência, Tecnologia e Inovação (MCTI)
 
-<img src="assets/separador.svg" alt="" width="100%">
+<img src="assets/perfil/resultados.svg" alt="Dois resultados medidos. CounterSpec: 15 de 30 requisitos sintéticos interpretados corretamente, contra 4 de 30 do mesmo modelo sozinho. Lesões dentárias em radiografias: AUC de 0,856 na EfficientNet-B0 e 0,855 na ResNet50, com cerca de 6 vezes menos parâmetros" width="100%">
 
 ### Projetos em destaque
 
@@ -72,11 +72,9 @@ Confere se uma skill de agente de IA faz o que promete antes de você instalar, 
 - **UnB**, monitor de Algoritmos e Programação, Estruturas de Dados e Álgebra Linear · 2025.2 a 2026.1<br>
   Cerca de 200 alunos atendidos.
 
-<img src="assets/separador.svg" alt="" width="100%">
+### Tecnologias
 
-### Inventário
-
-<img src="assets/inventario.svg" alt="Inventário de jogo em pixel art com seis itens: Python, Java, C++, PyTorch, Docker e Arch Linux" width="100%">
+<img src="assets/perfil/stack.svg" alt="Tecnologias organizadas como camadas de uma rede neural. Linguagens: Python, C++, Java e TypeScript. Dados: PostgreSQL, MySQL e SQLite. Modelos: PyTorch e Ollama. Agentes e web: MCP, FastAPI, Spring Boot e React. Testes e deploy: Pytest, Playwright, Docker e GitHub Actions" width="100%">
 
 **IA:** PyTorch, LLMs locais com Ollama, servidores MCP, avaliação de LLMs<br>
 **Web e dados:** FastAPI, Flask, React, TypeScript, Spring Boot, PostgreSQL, MySQL<br>
@@ -91,8 +89,8 @@ Nas horas vagas: [programação competitiva](https://codeforces.com/profile/EduP
 
 <div align="center">
 
-<img src="https://github-readme-stats-extended.vercel.app/api?username=Edupizzol&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true&locale=pt-br" alt="Estatísticas de Edupizzol no GitHub: estrelas, commits, pull requests e issues">
-<img src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Edupizzol&layout=compact&theme=dracula&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos repositórios de Edupizzol">
+<img src="https://github-readme-stats-extended.vercel.app/api?username=Edupizzol&show_icons=true&include_all_commits=true&bg_color=0f1b3d&title_color=f9b868&text_color=f6ead0&icon_color=f0803c&hide_border=true&locale=pt-br" alt="Estatísticas de Edupizzol no GitHub: estrelas, commits, pull requests e issues">
+<img src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Edupizzol&layout=compact&bg_color=0f1b3d&title_color=f9b868&text_color=f6ead0&icon_color=f0803c&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos repositórios de Edupizzol">
 
 </div>
 
