@@ -1,0 +1,37 @@
+name: cidade de contribuicoes 3D
+
+on:
+  # todo dia às 3h de Brasília (6h UTC)
+  schedule:
+    - cron: "0 6 * * *"
+  # permite rodar manualmente
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      # versão fixada por commit, para o código não mudar sem revisão
+      - name: gerar a cidade
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # a Action gera dez variantes; só a usada no README é salva
+      - name: salvar a imagem
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/profile-night-view.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza cidade de contribuições"
+            git push
+          fi

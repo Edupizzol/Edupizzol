@@ -82,6 +82,14 @@ Confere se uma skill de agente de IA faz o que promete antes de você instalar, 
 
 Nas horas vagas: [programação competitiva](https://codeforces.com/profile/EduPizzol), xadrez blitz e death metal.
 
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-view.svg" alt="Cidade 3D das contribuições de Eduardo no GitHub no último ano: cada bloco é um dia, e os dias com mais contribuições são mais altos e claros" width="100%">
+
+<sub>Cada prédio é um dia do meu último ano no GitHub</sub>
+
+</div>
+
 <details>
 <summary><b>Estatísticas do GitHub</b></summary>
 
